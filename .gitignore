@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.MP4
+*.srt
+*.SRT
+*.jpg
+.vscode/
